@@ -7,6 +7,7 @@ Este projeto tem o objetivo de facilitar a manipulação de arquivos classificad
 <img width="922" height="691" alt="exemplo_tcc" src="https://github.com/user-attachments/assets/daf4334f-413e-4564-b408-1db304bbf823" />
 
 > Fonte: do autor. Imagem obtida pelo [LAPIG](https://lapig.iesa.ufg.br/)
+
 Neste projeto existem métodos responsáveis por:
 
 - Realizar o download das imagens já previamente classificadas.
